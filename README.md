@@ -1,6 +1,6 @@
 ## Hi, I'm Marius 👋
 
-Third-year Computer Science student at the **Technical University of Cluj-Napoca** (Faculty of Automation and Computer Science).
+Fourth-year Computer Science student at the **Technical University of Cluj-Napoca** (Faculty of Automation and Computer Science).
 I like taking ideas from prototype to a working product — from microservice back-ends and full-stack web apps to embedded systems.
 
 - 🚗 **Summer 2026:** Embedded Software Intern at **AROBS Transilvania Software** (Automotive & Embedded) — autonomous mobile robot with Arduino + Raspberry Pi 4, safety watchdog and automated tests
@@ -28,4 +28,4 @@ I like taking ideas from prototype to a working product — from microservice ba
 | [Microkernel_app_real_estate](https://github.com/Wasabi295/Microkernel_app_real_estate) | JavaFX app with runtime-loaded plugins (microkernel + MVVM) |
 
 ### Contact
-📧 pruteanumarius60@gmail.com
+📧 pruteanumarius60@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/marius-pruteanu-420989452)
